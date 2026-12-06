@@ -1,0 +1,32 @@
+# Unity-generated folders. Never distribute or commit these; every computer
+# must generate its own copies.
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# IDE-generated files.
+/.vs/
+/.vscode/
+*.csproj
+*.sln
+*.unityproj
+*.user
+*.userprefs
+*.pidb
+*.pdb
+*.mdb
+
+# Operating-system files.
+.DS_Store
+Thumbs.db
+
+# Unity crash/build artifacts.
+*.log
+*.tmp
+sysinfo.txt
